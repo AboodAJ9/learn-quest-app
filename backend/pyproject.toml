@@ -1,0 +1,25 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abdallah Jaber", email = "abdallah.jaber@meso.design" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "docling>=2.150.1",
+    "fastapi>=0.163.1",
+    "llama-index-core>=0.14.26",
+    "llama-index-embeddings-huggingface>=0.9.0",
+    "llama-index-llms-google-genai>=0.12.0",
+    "llama-index-llms-ollama>=0.12.0",
+    "llama-index-vector-stores-qdrant>=0.11.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "uvicorn[standard]>=0.54.0",
+]
+
+
+[tool.uv]
+package = false
